@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mindloop — Get Inspired with Us</title>
+  <meta
+    name="description"
+    content="Join Mindloop's feed for meaningful updates, news around technology, and a shared journey toward depth and direction."
+  />
+
+  <!-- Fonts: Inter (sans) + Instrument Serif (italic accent) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 1. Navbar -->
+  <header class="navbar">
+    <a href="#" class="navbar__logo">
+      <span class="logo-mark logo-mark--sm"><span class="logo-mark__inner logo-mark__inner--sm"></span></span>
+      <span class="navbar__logo-text">Mindloop</span>
+    </a>
+
+    <nav class="navbar__nav" aria-label="Primary">
+      <a href="#" class="navbar__link">Home</a>
+      <span class="navbar__dot" aria-hidden="true">•</span>
+      <a href="#" class="navbar__link">How It Works</a>
+      <span class="navbar__dot" aria-hidden="true">•</span>
+      <a href="#" class="navbar__link">Philosophy</a>
+      <span class="navbar__dot" aria-hidden="true">•</span>
+      <a href="#" class="navbar__link">Use Cases</a>
+    </nav>
+
+    <div class="navbar__socials">
+      <a href="#" class="navbar__social liquid-glass" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#" class="navbar__social liquid-glass" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="7.5" y1="10.5" x2="7.5" y2="16.5"/><circle cx="7.5" cy="7.2" r="0.4" fill="currentColor" stroke="none"/><path d="M11.5 16.5v-4a2 2 0 0 1 4 0v4"/><line x1="11.5" y1="11" x2="11.5" y2="16.5"/></svg>
+      </a>
+      <a href="#" class="navbar__social liquid-glass" aria-label="Twitter">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5.5c-.7.4-1.5.7-2.3.8.8-.5 1.4-1.3 1.7-2.2-.8.5-1.7.8-2.6 1-1.5-1.6-4-1.6-5.4.1-.9 1-1.2 2.4-.8 3.7-3-.2-5.7-1.6-7.6-3.9-1 1.7-.5 3.9 1.2 5-.6 0-1.2-.2-1.7-.5 0 1.8 1.3 3.3 3 3.7-.6.2-1.2.2-1.8.1.5 1.6 2 2.7 3.7 2.7-1.5 1.2-3.4 1.8-5.4 1.7 1.9 1.2 4.1 1.9 6.4 1.9 7.4 0 11.6-6.4 11.4-12.1.8-.6 1.4-1.3 1.9-2.1Z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 2. Hero -->
+    <section class="hero">
+      <video
+        class="hero__video"
+        src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_120549_0cd82c36-56b3-4dd9-b190-069cfc3a623f.mp4"
+        autoplay loop muted playsinline
+      ></video>
+      <div class="hero__fade" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <div class="hero__proof hero-anim" style="--delay:0s">
+          <div class="hero__avatars">
+            <img src="assets/avatar-1.png" alt="" class="hero__avatar" />
+            <img src="assets/avatar-2.png" alt="" class="hero__avatar" />
+            <img src="assets/avatar-3.png" alt="" class="hero__avatar" />
+          </div>
+          <span class="hero__proof-text">7,000+ people already subscribed</span>
+        </div>
+
+        <h1 class="hero__heading hero-anim" style="--delay:0.1s">
+          Get <em class="serif-italic">Inspired</em> with Us
+        </h1>
+
+        <p class="hero__subtitle hero-anim" style="--delay:0.2s">
+          Join our feed for meaningful updates, news around technology and a shared journey toward depth and direction.
+        </p>
+
+        <form class="hero__form liquid-glass hero-anim" style="--delay:0.3s" id="subscribe-form">
+          <input
+            type="email"
+            required
+            placeholder="Enter your email"
+            class="hero__input"
+            id="subscribe-email"
+            aria-label="Email address"
+          />
+          <button type="submit" class="hero__submit" id="subscribe-button">
+            <span class="hero__submit-label">SUBSCRIBE</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3. Search has changed -->
+    <section class="search">
+      <h2 class="search__heading" data-reveal>
+        Search has <em class="serif-italic">changed.</em> Have you?
+      </h2>
+
+      <p class="search__subtitle" data-reveal style="transition-delay:.1s">
+        The way people discover ideas has shifted from typed queries to conversational answers — and the platforms shaping those answers are changing by the month.
+      </p>
+
+      <div class="search__grid">
+        <div class="search__card" data-reveal style="transition-delay:0s">
+          <img src="assets/icon-chatgpt.png" alt="ChatGPT" class="search__icon" />
+          <h3 class="search__name">ChatGPT</h3>
+          <p class="search__desc">Millions ask it questions before they ever open a search bar.</p>
+        </div>
+        <div class="search__card" data-reveal style="transition-delay:.1s">
+          <img src="assets/icon-perplexity.png" alt="Perplexity" class="search__icon" />
+          <h3 class="search__name">Perplexity</h3>
+          <p class="search__desc">Answers arrive cited, summarized, and ready to act on.</p>
+        </div>
+        <div class="search__card" data-reveal style="transition-delay:.2s">
+          <img src="assets/icon-google.png" alt="Google AI" class="search__icon" />
+          <h3 class="search__name">Google AI</h3>
+          <p class="search__desc">AI overviews now sit above every link on the page.</p>
+        </div>
+      </div>
+
+      <p class="search__tagline" data-reveal style="transition-delay:.2s">
+        If you don't answer the questions, someone else will.
+      </p>
+    </section>
+
+    <!-- 4. Mission -->
+    <section class="mission">
+      <div class="mission__inner">
+        <video
+          class="mission__video"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_132944_a0d124bb-eaa1-4082-aa30-2310efb42b4b.mp4"
+          autoplay loop muted playsinline
+        ></video>
+
+        <p class="mission__paragraph mission__paragraph--1" id="mission-p1"></p>
+        <p class="mission__paragraph mission__paragraph--2" id="mission-p2"></p>
+      </div>
+    </section>
+
+    <!-- 5. Solution -->
+    <section class="solution">
+      <div class="solution__inner">
+        <p class="solution__label" data-reveal>SOLUTION</p>
+
+        <h2 class="solution__heading" data-reveal style="transition-delay:.05s">
+          The platform for <em class="serif-italic">meaningful</em> content
+        </h2>
+
+        <video
+          class="solution__video"
+          data-reveal
+          style="transition-delay:.1s"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_125119_8e5ae31c-0021-4396-bc08-f7aebeb877a2.mp4"
+          autoplay loop muted playsinline
+        ></video>
+
+        <div class="solution__grid">
+          <div class="solution__feature" data-reveal style="transition-delay:0s">
+            <h3 class="solution__feature-title">Curated Feed</h3>
+            <p class="solution__feature-desc">A single stream of writing worth your attention, sorted by relevance, not by clicks.</p>
+          </div>
+          <div class="solution__feature" data-reveal style="transition-delay:.1s">
+            <h3 class="solution__feature-title">Writer Tools</h3>
+            <p class="solution__feature-desc">Drafting, scheduling, and analytics built for people who write regularly, not occasionally.</p>
+          </div>
+          <div class="solution__feature" data-reveal style="transition-delay:.2s">
+            <h3 class="solution__feature-title">Community</h3>
+            <p class="solution__feature-desc">Replies, threads, and discussion that live next to the writing, not buried in another app.</p>
+          </div>
+          <div class="solution__feature" data-reveal style="transition-delay:.3s">
+            <h3 class="solution__feature-title">Distribution</h3>
+            <p class="solution__feature-desc">Every issue reaches inboxes, feeds, and search at once, without extra work on your end.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Voices — Writer testimonials masonry -->
+    <section class="voices">
+      <div class="voices__inner">
+        <p class="voices__label" data-reveal>VOICES</p>
+        <h2 class="voices__heading" data-reveal style="transition-delay:.05s">
+          Hear from the <em class="serif-italic">writers</em>
+        </h2>
+        <p class="voices__subtitle" data-reveal style="transition-delay:.1s">
+          Real thoughts from creators who chose depth over distraction.
+        </p>
+
+        <div class="masonry masonry--3col">
+          <div class="masonry__item masonry__item--tall liquid-glass" data-reveal style="transition-delay:0s">
+            <p class="voices__quote">"Mindloop gave my newsletter the reach I'd been chasing for two years. The audience here actually reads — they don't just scroll."</p>
+            <div class="voices__author">
+              <div class="voices__author-avatar">S</div>
+              <div>
+                <p class="voices__author-name">Sarah Chen</p>
+                <p class="voices__author-role">Tech Essayist</p>
+              </div>
+            </div>
+          </div>
+          <div class="masonry__item liquid-glass" data-reveal style="transition-delay:.1s">
+            <p class="voices__quote">"Finally, a platform that treats long-form writing as a feature, not a bug."</p>
+            <div class="voices__author">
+              <div class="voices__author-avatar">M</div>
+              <div>
+                <p class="voices__author-name">Marcus Rivera</p>
+                <p class="voices__author-role">Design Thinker</p>
+              </div>
+            </div>
+          </div>
+          <div class="masonry__item liquid-glass" data-reveal style="transition-delay:.15s">
+            <p class="voices__quote">"My open rates tripled. The curation algorithm surfaces content to people who genuinely care."</p>
+            <div class="voices__author">
+              <div class="voices__author-avatar">A</div>
+              <div>
+                <p class="voices__author-name">Anika Patel</p>
+                <p class="voices__author-role">AI Researcher</p>
+              </div>
+            </div>
+          </div>
+          <div class="masonry__item masonry__item--tall liquid-glass" data-reveal style="transition-delay:.2s">
+            <p class="voices__quote">"I stopped writing for algorithms and started writing for humans again. The community here responds with nuance, not noise. Every conversation pushes my thinking forward."</p>
+            <div class="voices__author">
+              <div class="voices__author-avatar">J</div>
+              <div>
+                <p class="voices__author-name">James Okafor</p>
+                <p class="voices__author-role">Climate Writer</p>
+              </div>
+            </div>
+          </div>
+          <div class="masonry__item liquid-glass" data-reveal style="transition-delay:.25s">
+            <p class="voices__quote">"Distribution without compromise. I own my list, my voice, and my schedule."</p>
+            <div class="voices__author">
+              <div class="voices__author-avatar">L</div>
+              <div>
+                <p class="voices__author-name">Lena Morales</p>
+                <p class="voices__author-role">Product Strategist</p>
+              </div>
+            </div>
+          </div>
+          <div class="masonry__item liquid-glass" data-reveal style="transition-delay:.3s">
+            <p class="voices__quote">"The analytics alone are worth it — I finally understand what resonates and why."</p>
+            <div class="voices__author">
+              <div class="voices__author-avatar">D</div>
+              <div>
+                <p class="voices__author-name">David Kwon</p>
+                <p class="voices__author-role">Startup Founder</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Topics — Content categories masonry -->
+    <section class="topics">
+      <div class="topics__inner">
+        <p class="topics__label" data-reveal>EXPLORE</p>
+        <h2 class="topics__heading" data-reveal style="transition-delay:.05s">
+          Depth across <em class="serif-italic">every</em> domain
+        </h2>
+
+        <div class="masonry masonry--4col">
+          <div class="masonry__item masonry__item--tall topics__card" data-reveal style="transition-delay:0s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="topics__name">Technology</h3>
+            <p class="topics__desc">Deep dives into AI, infrastructure, developer tools, and the systems shaping how we build.</p>
+            <span class="topics__count">2,400+ articles</span>
+          </div>
+          <div class="masonry__item topics__card" data-reveal style="transition-delay:.08s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="topics__name">Culture</h3>
+            <p class="topics__desc">Essays on how we live, work, and connect in a shifting world.</p>
+            <span class="topics__count">1,800+ articles</span>
+          </div>
+          <div class="masonry__item topics__card" data-reveal style="transition-delay:.16s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+            </div>
+            <h3 class="topics__name">Business</h3>
+            <p class="topics__desc">Strategy, growth, and the decisions behind lasting companies.</p>
+            <span class="topics__count">1,500+ articles</span>
+          </div>
+          <div class="masonry__item masonry__item--tall topics__card" data-reveal style="transition-delay:.24s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="topics__name">Philosophy</h3>
+            <p class="topics__desc">Thought pieces on meaning, ethics, and the ideas that shape our inner world. The questions that don't have easy answers.</p>
+            <span class="topics__count">900+ articles</span>
+          </div>
+          <div class="masonry__item topics__card" data-reveal style="transition-delay:.1s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 class="topics__name">Science</h3>
+            <p class="topics__desc">Research, discovery, and the frontiers of human understanding.</p>
+            <span class="topics__count">1,200+ articles</span>
+          </div>
+          <div class="masonry__item topics__card" data-reveal style="transition-delay:.18s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
+            </div>
+            <h3 class="topics__name">Psychology</h3>
+            <p class="topics__desc">How minds work, habits form, and people change.</p>
+            <span class="topics__count">1,100+ articles</span>
+          </div>
+          <div class="masonry__item topics__card" data-reveal style="transition-delay:.26s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <h3 class="topics__name">Design</h3>
+            <p class="topics__desc">Visual thinking, systems design, and craft at every scale.</p>
+            <span class="topics__count">950+ articles</span>
+          </div>
+          <div class="masonry__item topics__card" data-reveal style="transition-delay:.32s">
+            <div class="topics__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 class="topics__name">Wellness</h3>
+            <p class="topics__desc">Body, mind, and the pursuit of a life well-lived.</p>
+            <span class="topics__count">800+ articles</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Insights — Metrics masonry -->
+    <section class="insights">
+      <div class="insights__inner">
+        <p class="insights__label" data-reveal>BY THE NUMBERS</p>
+        <h2 class="insights__heading" data-reveal style="transition-delay:.05s">
+          Growth that <em class="serif-italic">speaks</em> for itself
+        </h2>
+
+        <div class="masonry masonry--3col">
+          <div class="masonry__item masonry__item--tall insights__card" data-reveal style="transition-delay:0s">
+            <span class="insights__number">7K+</span>
+            <h3 class="insights__metric">Active Subscribers</h3>
+            <p class="insights__detail">Readers who chose signal over noise. Growing 12% month-over-month.</p>
+          </div>
+          <div class="masonry__item insights__card" data-reveal style="transition-delay:.1s">
+            <span class="insights__number">62%</span>
+            <h3 class="insights__metric">Avg. Open Rate</h3>
+            <p class="insights__detail">Industry average sits at 21%. Our writers earn attention.</p>
+          </div>
+          <div class="masonry__item insights__card" data-reveal style="transition-delay:.15s">
+            <span class="insights__number">4.2m</span>
+            <h3 class="insights__metric">Minutes Read</h3>
+            <p class="insights__detail">Time spent actually reading, not bouncing.</p>
+          </div>
+          <div class="masonry__item insights__card" data-reveal style="transition-delay:.2s">
+            <span class="insights__number">340+</span>
+            <h3 class="insights__metric">Writers</h3>
+            <p class="insights__detail">Independent voices publishing weekly across 40+ topics.</p>
+          </div>
+          <div class="masonry__item masonry__item--tall insights__card" data-reveal style="transition-delay:.25s">
+            <span class="insights__number">18</span>
+            <h3 class="insights__metric">Countries</h3>
+            <p class="insights__detail">A global community of curious minds, connected through ideas that transcend borders.</p>
+          </div>
+          <div class="masonry__item insights__card" data-reveal style="transition-delay:.3s">
+            <span class="insights__number">8 min</span>
+            <h3 class="insights__metric">Avg. Read Time</h3>
+            <p class="insights__detail">Long enough to matter. Short enough to finish.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Stories — Featured articles masonry -->
+    <section class="stories">
+      <div class="stories__inner">
+        <p class="stories__label" data-reveal>FEATURED</p>
+        <h2 class="stories__heading" data-reveal style="transition-delay:.05s">
+          Stories worth your <em class="serif-italic">time</em>
+        </h2>
+
+        <div class="masonry masonry--3col">
+          <div class="masonry__item masonry__item--tall stories__card" data-reveal style="transition-delay:0s">
+            <div class="stories__card-img" style="background:linear-gradient(135deg, hsl(200 15% 15%), hsl(220 20% 10%))"></div>
+            <span class="stories__tag">Technology</span>
+            <h3 class="stories__title">The Quiet Revolution in Local-First Software</h3>
+            <p class="stories__excerpt">Why the next wave of apps won't need the cloud — and what that means for everyone building today.</p>
+            <div class="stories__meta">
+              <span>Sarah Chen</span>
+              <span>12 min read</span>
+            </div>
+          </div>
+          <div class="masonry__item stories__card" data-reveal style="transition-delay:.1s">
+            <div class="stories__card-img" style="background:linear-gradient(135deg, hsl(170 15% 15%), hsl(190 20% 10%))"></div>
+            <span class="stories__tag">Philosophy</span>
+            <h3 class="stories__title">On Attention as a Moral Act</h3>
+            <p class="stories__excerpt">What we choose to notice shapes who we become.</p>
+            <div class="stories__meta">
+              <span>James Okafor</span>
+              <span>7 min read</span>
+            </div>
+          </div>
+          <div class="masonry__item stories__card" data-reveal style="transition-delay:.15s">
+            <div class="stories__card-img" style="background:linear-gradient(135deg, hsl(280 15% 15%), hsl(300 20% 10%))"></div>
+            <span class="stories__tag">Design</span>
+            <h3 class="stories__title">Why Great Interfaces Disappear</h3>
+            <p class="stories__excerpt">The best design is the kind you never think about.</p>
+            <div class="stories__meta">
+              <span>Marcus Rivera</span>
+              <span>5 min read</span>
+            </div>
+          </div>
+          <div class="masonry__item stories__card" data-reveal style="transition-delay:.2s">
+            <div class="stories__card-img" style="background:linear-gradient(135deg, hsl(30 15% 15%), hsl(50 20% 10%))"></div>
+            <span class="stories__tag">Business</span>
+            <h3 class="stories__title">The Founder's Dilemma Nobody Talks About</h3>
+            <p class="stories__excerpt">Growth demands you become someone new. That's the hardest part.</p>
+            <div class="stories__meta">
+              <span>David Kwon</span>
+              <span>9 min read</span>
+            </div>
+          </div>
+          <div class="masonry__item masonry__item--tall stories__card" data-reveal style="transition-delay:.25s">
+            <div class="stories__card-img stories__card-img--lg" style="background:linear-gradient(135deg, hsl(340 15% 15%), hsl(360 20% 10%))"></div>
+            <span class="stories__tag">Science</span>
+            <h3 class="stories__title">Mapping the Brain's Default Network</h3>
+            <p class="stories__excerpt">Neuroscience is finally catching up to what meditators have known for centuries — the brain's resting state isn't rest at all.</p>
+            <div class="stories__meta">
+              <span>Anika Patel</span>
+              <span>14 min read</span>
+            </div>
+          </div>
+          <div class="masonry__item stories__card" data-reveal style="transition-delay:.3s">
+            <div class="stories__card-img" style="background:linear-gradient(135deg, hsl(140 15% 15%), hsl(160 20% 10%))"></div>
+            <span class="stories__tag">Culture</span>
+            <h3 class="stories__title">The Return of the Slow Web</h3>
+            <p class="stories__excerpt">A growing movement to build internet spaces worth lingering in.</p>
+            <div class="stories__meta">
+              <span>Lena Morales</span>
+              <span>6 min read</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Workflow — Content creation process masonry -->
+    <section class="workflow">
+      <div class="workflow__inner">
+        <p class="workflow__label" data-reveal>HOW IT WORKS</p>
+        <h2 class="workflow__heading" data-reveal style="transition-delay:.05s">
+          From idea to <em class="serif-italic">inbox</em>
+        </h2>
+        <p class="workflow__subtitle" data-reveal style="transition-delay:.1s">
+          A streamlined path from first draft to fully distributed — without the usual friction.
+        </p>
+
+        <div class="masonry masonry--3col">
+          <div class="masonry__item masonry__item--tall workflow__card" data-reveal style="transition-delay:0s">
+            <span class="workflow__step">01</span>
+            <h3 class="workflow__step-title">Write</h3>
+            <p class="workflow__step-desc">A distraction-free editor built for long-form. Markdown, rich text, and embeds — all in one canvas. Draft at your own pace with auto-save and version history.</p>
+          </div>
+          <div class="masonry__item workflow__card" data-reveal style="transition-delay:.1s">
+            <span class="workflow__step">02</span>
+            <h3 class="workflow__step-title">Refine</h3>
+            <p class="workflow__step-desc">AI-powered editing suggestions, readability scores, and tone checks that respect your voice.</p>
+          </div>
+          <div class="masonry__item workflow__card" data-reveal style="transition-delay:.15s">
+            <span class="workflow__step">03</span>
+            <h3 class="workflow__step-title">Schedule</h3>
+            <p class="workflow__step-desc">Pick the perfect send time or let our algorithm find it for you.</p>
+          </div>
+          <div class="masonry__item workflow__card" data-reveal style="transition-delay:.2s">
+            <span class="workflow__step">04</span>
+            <h3 class="workflow__step-title">Distribute</h3>
+            <p class="workflow__step-desc">One click sends to email, web feed, and search — simultaneously.</p>
+          </div>
+          <div class="masonry__item masonry__item--tall workflow__card" data-reveal style="transition-delay:.25s">
+            <span class="workflow__step">05</span>
+            <h3 class="workflow__step-title">Measure</h3>
+            <p class="workflow__step-desc">Real-time analytics that go beyond opens and clicks. Understand read depth, share patterns, and audience engagement over time. Know exactly what resonates.</p>
+          </div>
+          <div class="masonry__item workflow__card" data-reveal style="transition-delay:.3s">
+            <span class="workflow__step">06</span>
+            <h3 class="workflow__step-title">Grow</h3>
+            <p class="workflow__step-desc">Cross-promotion, recommendations, and a discovery engine that brings readers to you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Community — Highlights masonry -->
+    <section class="community">
+      <div class="community__inner">
+        <p class="community__label" data-reveal>COMMUNITY</p>
+        <h2 class="community__heading" data-reveal style="transition-delay:.05s">
+          A network built on <em class="serif-italic">substance</em>
+        </h2>
+
+        <div class="masonry masonry--4col">
+          <div class="masonry__item masonry__item--tall community__card liquid-glass" data-reveal style="transition-delay:0s">
+            <div class="community__card-type">Discussion</div>
+            <h3 class="community__card-title">Is long-form dead?</h3>
+            <p class="community__card-body">The debate that sparked 200+ thoughtful replies and zero hot takes. Our community's finest hour.</p>
+            <span class="community__card-stat">247 replies</span>
+          </div>
+          <div class="masonry__item community__card liquid-glass" data-reveal style="transition-delay:.08s">
+            <div class="community__card-type">Event</div>
+            <h3 class="community__card-title">Writer's Room</h3>
+            <p class="community__card-body">Weekly live sessions where writers workshop drafts together.</p>
+            <span class="community__card-stat">Every Thursday</span>
+          </div>
+          <div class="masonry__item community__card liquid-glass" data-reveal style="transition-delay:.16s">
+            <div class="community__card-type">Milestone</div>
+            <h3 class="community__card-title">5,000 Subscribers</h3>
+            <p class="community__card-body">Reached in 8 months — entirely through organic growth.</p>
+            <span class="community__card-stat">Dec 2025</span>
+          </div>
+          <div class="masonry__item community__card liquid-glass" data-reveal style="transition-delay:.24s">
+            <div class="community__card-type">Collaboration</div>
+            <h3 class="community__card-title">Cross-Pollination</h3>
+            <p class="community__card-body">Writers partner on series that span domains.</p>
+            <span class="community__card-stat">30+ collabs</span>
+          </div>
+          <div class="masonry__item community__card liquid-glass" data-reveal style="transition-delay:.1s">
+            <div class="community__card-type">Recognition</div>
+            <h3 class="community__card-title">Editor's Picks</h3>
+            <p class="community__card-body">Curated weekly highlights chosen by readers, not algorithms.</p>
+            <span class="community__card-stat">Weekly</span>
+          </div>
+          <div class="masonry__item masonry__item--tall community__card liquid-glass" data-reveal style="transition-delay:.18s">
+            <div class="community__card-type">AMA</div>
+            <h3 class="community__card-title">Ask Me Anything</h3>
+            <p class="community__card-body">Monthly deep-dives with featured writers. Unscripted, unfiltered, and genuinely useful. Past guests include founders, researchers, and independent thinkers.</p>
+            <span class="community__card-stat">Monthly</span>
+          </div>
+          <div class="masonry__item community__card liquid-glass" data-reveal style="transition-delay:.26s">
+            <div class="community__card-type">Challenge</div>
+            <h3 class="community__card-title">30-Day Writing Sprint</h3>
+            <p class="community__card-body">Ship one piece every day. 400+ participants last round.</p>
+            <span class="community__card-stat">Next: July</span>
+          </div>
+          <div class="masonry__item community__card liquid-glass" data-reveal style="transition-delay:.32s">
+            <div class="community__card-type">Resource</div>
+            <h3 class="community__card-title">Style Guide</h3>
+            <p class="community__card-body">Community-maintained writing guide, open to all.</p>
+            <span class="community__card-stat">v3.2</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. CTA -->
+    <section class="cta">
+      <video class="cta__video" id="cta-video" autoplay loop muted playsinline></video>
+      <div class="cta__overlay" aria-hidden="true"></div>
+
+      <div class="cta__content">
+        <div data-reveal>
+          <span class="logo-mark logo-mark--lg"><span class="logo-mark__inner logo-mark__inner--lg"></span></span>
+        </div>
+
+        <h2 class="cta__heading" data-reveal style="transition-delay:.1s">
+          <em class="serif-italic">Start Your Journey</em>
+        </h2>
+
+        <p class="cta__subtitle" data-reveal style="transition-delay:.15s">
+          Become part of a feed built for depth, direction, and the people writing toward both.
+        </p>
+
+        <div class="cta__actions" data-reveal style="transition-delay:.2s">
+          <button class="btn btn--primary">Subscribe Now</button>
+          <button class="btn btn--glass liquid-glass">Start Writing</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="footer">
+    <p class="footer__copy">© 2026 Mindloop. All rights reserved.</p>
+    <div class="footer__links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
